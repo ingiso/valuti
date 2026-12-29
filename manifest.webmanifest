@@ -1,0 +1,15 @@
+{
+  "name": "Валутен калкулатор",
+  "short_name": "Валути",
+  "lang": "bg",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E6ECEA",
+  "theme_color": "#E6ECEA",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

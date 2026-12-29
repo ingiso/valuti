@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>Валутен калкулатор</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Валути">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E6ECEA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101715" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="converter" class="screen">
+  <header>
+    <div><h1>Валутен калкулатор</h1><p id="date" role="status"></p></div>
+    <button id="refresh" class="icon" aria-label="Обнови курсовете"></button>
+  </header>
+  <div class="scroll"><div id="rows"></div><button id="manage">Управление на валутите</button></div>
+  <div id="pad"></div>
+</main>
+<section id="managing" class="screen" hidden>
+  <header class="bar"><button class="back icon" aria-label="Назад"></button><h1>Моите валути</h1></header>
+  <div class="scroll"><ul id="mine"></ul></div>
+  <button id="add">Добави валута</button>
+</section>
+<section id="picker" class="screen" hidden>
+  <header class="bar"><button class="back icon" aria-label="Назад"></button><h1 id="pickerTitle"></h1></header>
+  <input id="search" type="search" placeholder="Код, валута или държава" aria-label="Търсене на валута" autocomplete="off" autocorrect="off" spellcheck="false">
+  <div class="scroll"><p id="none" hidden></p><ul id="found"></ul></div>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
